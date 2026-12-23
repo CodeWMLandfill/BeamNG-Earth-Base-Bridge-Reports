@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "20261223T211655Z-71fed0c1",
+  "createdAt": "2026-12-23T21:16:55.289Z",
+  "lat": 35.552089,
+  "lon": -82.872343,
+  "kind": "bridge",
+  "addonId": "beamng-earth-bridge-rail-fixes",
+  "sourceMod": "bridge-rail-fixes",
+  "summary": "In-game bridge report @ 35.55209, -82.87234",
+  "note": "Captured with Ctrl+Shift+B silent 1-hotkey reporter. [loading_incomplete: queued_road_tiles]",
+  "earthVersion": "1.11.5-beta",
+  "addonVersion": "0.7.6",
+  "bridgeFixesInstalled": false,
+  "bridgeFixesState": "installed_disabled",
+  "bridgeFixesVersion": "0.7.6",
+  "headingDeg": 247.13,
+  "altM": 802.59,
+  "speedMs": 34.25,
+  "camera": {
+    "forward": [
+      -0.84160442372815,
+      -0.41120549431756,
+      -0.35016001399969
+    ],
+    "pos": [
+      -6555.2404511128,
+      1345.3412098051,
+      801.75221901779
+    ]
+  },
+  "nearest": {
+    "loading": {
+      "reason": "queued_road_tiles",
+      "roadsQueued": 7
+    },
+    "experimentalFlags": [
+      "roadSigns",
+      "expNewSidewalks",
+      "expDropRails",
+      "expEntranceFlares",
+      "expPriorityStops",
+      "expCliffWalls",
+      "expTunnelLids",
+      "expSubseaTunnels",
+      "expAiTunnels",
+      "expCatenary",
+      "expRailTunnels",
+      "expRailCurves",
+      "expWinter",
+      "expWetRoads",
+      "expPuddlesV2",
+      "expLeafCycle",
+      "expLocalSnow",
+      "expLocalRoadState"
+    ]
+  },
+  "experimentalFlags": [
+    "roadSigns",
+    "expNewSidewalks",
+    "expDropRails",
+    "expEntranceFlares",
+    "expPriorityStops",
+    "expCliffWalls",
+    "expTunnelLids",
+    "expSubseaTunnels",
+    "expAiTunnels",
+    "expCatenary",
+    "expRailTunnels",
+    "expRailCurves",
+    "expWinter",
+    "expWetRoads",
+    "expPuddlesV2",
+    "expLeafCycle",
+    "expLocalSnow",
+    "expLocalRoadState"
+  ],
+  "loading_incomplete": true,
+  "loading_reason": "queued_road_tiles",
+  "screenshotPath": "screenshots/2026-12-23/20261223T211655Z-71fed0c1.jpg"
+}
