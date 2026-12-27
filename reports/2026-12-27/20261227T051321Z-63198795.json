@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "id": "20261227T051321Z-63198795",
+  "createdAt": "2026-12-27T05:13:21.041Z",
+  "lat": 36.138818,
+  "lon": -80.239384,
+  "kind": "bridge",
+  "addonId": "beamng-earth-bridge-rail-fixes",
+  "sourceMod": "bridge-rail-fixes",
+  "summary": "In-game bridge report @ 36.13882, -80.23938",
+  "note": "Captured with Ctrl+Shift+B silent 1-hotkey reporter. [loading_incomplete: graded_first_block_pending,roads_pending,queued_road_tiles]",
+  "earthVersion": "1.11.5-beta",
+  "addonVersion": "0.8.0",
+  "bridgeFixesInstalled": false,
+  "bridgeFixesState": "installed_disabled",
+  "bridgeFixesVersion": "0.8.0",
+  "headingDeg": 358.29,
+  "altM": 300.67,
+  "speedMs": 51.68,
+  "camera": {
+    "forward": [
+      0.25575082169767,
+      -0.93521042742476,
+      -0.24489380073199
+    ],
+    "pos": [
+      -10746.568241019,
+      3207.795450461,
+      292.99430438615
+    ]
+  },
+  "nearest": {
+    "loading": {
+      "groundDone": 0,
+      "roadsWant": 45,
+      "reason": "graded_first_block_pending,roads_pending,queued_road_tiles",
+      "groundWant": 1,
+      "roadsQueued": 36,
+      "roadsDone": 34
+    },
+    "experimentalFlags": [
+      "roadSigns",
+      "expNewSidewalks",
+      "expDropRails",
+      "expEntranceFlares",
+      "expPriorityStops",
+      "expCliffWalls",
+      "expTunnelLids",
+      "expSubseaTunnels",
+      "expAiTunnels",
+      "expCatenary",
+      "expRailTunnels",
+      "expRailCurves",
+      "expWinter",
+      "expWetRoads",
+      "expPuddlesV2",
+      "expLeafCycle",
+      "expLocalSnow",
+      "expLocalRoadState"
+    ]
+  },
+  "experimentalFlags": [
+    "roadSigns",
+    "expNewSidewalks",
+    "expDropRails",
+    "expEntranceFlares",
+    "expPriorityStops",
+    "expCliffWalls",
+    "expTunnelLids",
+    "expSubseaTunnels",
+    "expAiTunnels",
+    "expCatenary",
+    "expRailTunnels",
+    "expRailCurves",
+    "expWinter",
+    "expWetRoads",
+    "expPuddlesV2",
+    "expLeafCycle",
+    "expLocalSnow",
+    "expLocalRoadState"
+  ],
+  "loading_incomplete": true,
+  "loading_reason": "graded_first_block_pending,roads_pending,queued_road_tiles",
+  "screenshotPath": "screenshots/2026-12-27/20261227T051321Z-63198795.jpg"
+}
