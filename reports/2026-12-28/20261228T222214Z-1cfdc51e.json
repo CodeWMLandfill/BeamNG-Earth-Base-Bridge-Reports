@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "20261228T222214Z-1cfdc51e",
+  "createdAt": "2026-12-28T22:22:14.273Z",
+  "lat": 38.317548,
+  "lon": -81.560872,
+  "kind": "bridge",
+  "addonId": "beamng-earth-bridge-rail-fixes",
+  "sourceMod": "bridge-rail-fixes",
+  "summary": "In-game bridge report @ 38.31755, -81.56087",
+  "note": "Captured with Ctrl+Shift+B silent 1-hotkey reporter.",
+  "earthVersion": "1.11.5-beta",
+  "addonVersion": "0.8.0",
+  "bridgeFixesInstalled": false,
+  "bridgeFixesState": "installed_disabled",
+  "bridgeFixesVersion": "0.8.0",
+  "headingDeg": 277.88,
+  "altM": 196.92,
+  "speedMs": 0,
+  "camera": {
+    "forward": [
+      -0.31158566047656,
+      -0.9124860178779,
+      -0.26511062476394
+    ],
+    "pos": [
+      800.12926387238,
+      8612.204074049,
+      192.95190496244
+    ]
+  },
+  "nearest": {
+    "experimentalFlags": [
+      "roadSigns",
+      "expNewSidewalks",
+      "expDropRails",
+      "expEntranceFlares",
+      "expPriorityStops",
+      "expCliffWalls",
+      "expTunnelLids",
+      "expSubseaTunnels",
+      "expAiTunnels",
+      "expCatenary",
+      "expRailTunnels",
+      "expRailCurves",
+      "expWinter",
+      "expWetRoads",
+      "expPuddlesV2",
+      "expLeafCycle",
+      "expLocalSnow",
+      "expLocalRoadState"
+    ]
+  },
+  "experimentalFlags": [
+    "roadSigns",
+    "expNewSidewalks",
+    "expDropRails",
+    "expEntranceFlares",
+    "expPriorityStops",
+    "expCliffWalls",
+    "expTunnelLids",
+    "expSubseaTunnels",
+    "expAiTunnels",
+    "expCatenary",
+    "expRailTunnels",
+    "expRailCurves",
+    "expWinter",
+    "expWetRoads",
+    "expPuddlesV2",
+    "expLeafCycle",
+    "expLocalSnow",
+    "expLocalRoadState"
+  ],
+  "screenshotPath": "screenshots/2026-12-28/20261228T222214Z-1cfdc51e.jpg"
+}
