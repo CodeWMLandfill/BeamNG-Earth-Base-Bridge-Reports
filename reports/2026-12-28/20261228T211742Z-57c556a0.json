@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "id": "20261228T211742Z-57c556a0",
+  "createdAt": "2026-12-28T21:17:42.302Z",
+  "lat": 38.131058,
+  "lon": -81.389184,
+  "kind": "bridge",
+  "addonId": "beamng-earth-bridge-rail-fixes",
+  "sourceMod": "bridge-rail-fixes",
+  "summary": "In-game bridge report @ 38.13106, -81.38918",
+  "note": "Captured with Ctrl+Shift+B silent 1-hotkey reporter. [loading_incomplete: graded_first_block_pending]",
+  "earthVersion": "1.11.5-beta",
+  "addonVersion": "0.8.0",
+  "bridgeFixesInstalled": false,
+  "bridgeFixesState": "installed_disabled",
+  "bridgeFixesVersion": "0.8.0",
+  "headingDeg": 311.04,
+  "altM": 231.39,
+  "speedMs": 46.34,
+  "camera": {
+    "forward": [
+      -0.68422715312442,
+      0.63378830327744,
+      -0.36075696743925
+    ],
+    "pos": [
+      74.54220414561,
+      2334.2172080445,
+      233.64780440266
+    ]
+  },
+  "nearest": {
+    "loading": {
+      "groundDone": 0,
+      "groundWant": 1,
+      "reason": "graded_first_block_pending"
+    },
+    "experimentalFlags": [
+      "roadSigns",
+      "expNewSidewalks",
+      "expDropRails",
+      "expEntranceFlares",
+      "expPriorityStops",
+      "expCliffWalls",
+      "expTunnelLids",
+      "expSubseaTunnels",
+      "expAiTunnels",
+      "expCatenary",
+      "expRailTunnels",
+      "expRailCurves",
+      "expWinter",
+      "expWetRoads",
+      "expPuddlesV2",
+      "expLeafCycle",
+      "expLocalSnow",
+      "expLocalRoadState"
+    ]
+  },
+  "experimentalFlags": [
+    "roadSigns",
+    "expNewSidewalks",
+    "expDropRails",
+    "expEntranceFlares",
+    "expPriorityStops",
+    "expCliffWalls",
+    "expTunnelLids",
+    "expSubseaTunnels",
+    "expAiTunnels",
+    "expCatenary",
+    "expRailTunnels",
+    "expRailCurves",
+    "expWinter",
+    "expWetRoads",
+    "expPuddlesV2",
+    "expLeafCycle",
+    "expLocalSnow",
+    "expLocalRoadState"
+  ],
+  "loading_incomplete": true,
+  "loading_reason": "graded_first_block_pending",
+  "screenshotPath": "screenshots/2026-12-28/20261228T211742Z-57c556a0.jpg"
+}
